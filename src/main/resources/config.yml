@@ -1,0 +1,132 @@
+# This settings will only effects this world only!, and this world wil be used as a lobby world
+lobby-settings:
+    world: world
+    spawn-location:
+        x: 0.5
+        y: 100.0
+        z: 0.5
+        yaw: 0.0
+        pitch: 0.0
+    world-settings:
+        time: 1000
+        weather: CLEAR
+    teleport-y: 90 # when players fall into void, teleport back to 'spawn-location'
+    item-drop: false # allow player to drop items in the inventory (default: false)
+    item-move: false # allow player to move items in the inventory (default: false)
+    can-damage: false # allow player to damage each other (default: false)
+    break-block: false # allow player to break blocks (default: false)
+    break-block-exempt: #allow some player name in the list here to break blocks in the lobby world
+        - MomorioUHT
+        - REAL_TEst
+
+# Define the item on "world"
+# items will be given to the player when joining the world
+# define many items as you need
+items:
+    # Type GUI - brings the gui up by name
+    # Type CMD - use to make player execute command when they right-click the item
+    # Type TELEPORT - use to make p
+    item1:
+        material:
+        type: CLAY_BALL
+        execute: 'bw quickjoin Solo'
+        name: '§a§lJoin BedWars §7(Right-Click)'
+        slot: 1
+    item2:
+        material: MAGMA_CREAM
+        type: CMD
+        execute: 'lobby'
+        name: '§c§lGo back to lobby §7(Right-Click)'
+        slot: 8
+    item3:
+        material: BLAZE_POWDER
+        type: TELEPORT
+        teleport-loc:
+            x: 0.0
+            y: 0.0
+            z: 0.0
+            yaw: 0.0
+            pitch: 0.0
+        name: '§c§lTeleport Test §7(Right-Click)'
+        slot: 4
+    item4:
+        material: WATCH
+        type: GUI
+        gui-name: server-selector
+        name: '§3§lServer Selector §7(Right-Click)'
+        slot: 0
+
+guis:
+    server-selector:
+        gui-title: "§3§lServer Selector"
+        gui-rows: 3
+        Bedwars:
+            item-name: "§c§lBedWars"
+            item-material: "BED"
+            item-slot: 10
+            item-lore:
+                - "§8minigame"
+                - "§7"
+                - "§7Protect your bed"
+                - "§7Destroy enemy beds"
+                - "§7"
+                - "§eClick to teleport to lobby!"
+            location:
+                x: 0.5
+                y: 96.0
+                z: -48.5
+                yaw: 180.0
+                pitch: 0.0
+        Skywars:
+            item-name: "§b§lSkyWars"
+            item-material: "EYE_OF_ENDER"
+            item-slot: 12
+            item-lore:
+                - "§8minigame"
+                - "§7"
+                - "§7Fight in the sky"
+                - "§7Loot islands"
+                - "§7"
+                - "§eClick to teleport to lobby!"
+            location:
+                x: 60.5
+                y: 96.0
+                z: -48.5
+                yaw: 180.0
+                pitch: 0.0
+        MurderMystery:
+            item-name: "§e§lMurder Mystery"
+            item-material: "BOW"
+            item-slot: 14
+            item-lore:
+                - "§8minigame"
+                - "§7"
+                - "§7Find the murderer"
+                - "§7Trust no one"
+                - "§7"
+                - "§eClick to teleport to lobby!"
+            location:
+                x: -59.5
+                y: 96.0
+                z: 48.5
+                yaw: 0.0
+                pitch: 0.0
+        LuckyblockWars:
+            item-name: "§6§lLuckyBlock Wars"
+            item-material: "GOLD_BLOCK"
+            item-slot: 16
+            item-lore:
+                - "§8minigame"
+                - "§7"
+                - "§7Random items"
+                - "§7Break lucky blocks"
+                - "§7"
+                - "§eClick to teleport to lobby!"
+            location:
+                x: 60.5
+                y: 96.0
+                z: 48.5
+                yaw: 0.0
+                pitch: 0.0
+
+

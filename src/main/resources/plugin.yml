@@ -1,0 +1,5 @@
+name: SubLobbyConfig
+main: com.toastergen.sublobbyconfig.Main
+version: 1.0
+api-version: 1.8
+author: MomorioUHT
